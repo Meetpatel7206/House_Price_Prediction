@@ -115,8 +115,3 @@ Sample input:
 
 ## 👨‍💻 Author
 **Meet Patel**
-
-B.Tech – Information Technology
-
-## 📌 Disclaimer
-This project is developed for educational and learning purposes. Predictions are based on the California Housing Dataset and should not be considered actual real-estate valuations.
