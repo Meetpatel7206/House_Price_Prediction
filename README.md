@@ -96,8 +96,6 @@ Sample input:
 
 **Predicted House Price: $224,023**
 
-*Note: This is an illustrative model prediction, not an actual property valuation.*
-
 ## 🚀 How to Run the Project
 
 1. Clone this repository.
